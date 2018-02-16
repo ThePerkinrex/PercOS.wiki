@@ -15,3 +15,6 @@ And it also has 1 function:
 We'll write a print statement so that we see how it works.  
 So, your class should look something like this:  
 <img src="https://github.com/ThePerkinrex/PercOS-wikiData/blob/master/Wiki%20Image%201.png?raw=true" height="250" width="auto">
+
+Additionaly you can add the `usage` variable, wich tells the usage command how your command works.
+This is just a string like this: `usage='assistant [question]'`
