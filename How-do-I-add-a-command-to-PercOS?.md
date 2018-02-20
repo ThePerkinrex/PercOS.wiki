@@ -11,7 +11,7 @@ This is really simple, a command has 3 predefined properties (they all are strin
 2. Description called `desc`, we'll say `desc = "this command starts the assistant"` so that the help message shows this
 3. Author called `author`, in my case I'll say `author = "ThePerkinrex"`  
 And it also has 1 function:
-1. `call(dire, usr, args=None)` where `dire` is a custom class that stores the current directory in PercOS's filesystem (`dire.dir`), the real directory where it is now (`dire.realdir`) and the base directory where all the filesystem is located (`dire.bd`) (`PercOS_filesystem/`by default). In the call function `usr` is a string with the name of the current user, and `args` is an optional argument which passes what the user did put after the command. Before the `def call(...)` line we should write `@staticmethod` so that the interpreter knows that the class doesn't need to be initialized to call that method  
+1. `call(self, dire, usr, args=None)` where `self` is your command class, `dire` is a custom class that stores the current directory in PercOS's filesystem (`dire.dir`), the real directory where it is now (`dire.realdir`) and the base directory where all the filesystem is located (`dire.bd`) (`PercOS_filesystem/`by default). In the call function `usr` is a string with the name of the current user, and `args` is an optional argument which passes what the user did put after the command. 
 We'll write a print statement so that we see how it works.
 Additionaly you can add the `usage` variable, wich tells the usage command how your command works.
 This is just a string like this: `usage='assistant [question]'`  
@@ -26,7 +26,7 @@ class Assistant(Command):
     author = "ThePerkinrex"
     usage = "assistant [question]"
 
-    @staticmethod
-    def call(dire, usr, args=None):
+    def call(self, dire, usr, args=None):
         print("this is my assistant")
 ```
+For more info check out the [command API](Command-API)
