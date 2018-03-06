@@ -11,3 +11,9 @@
 * `getUsersInfo(self)`: This method will return a `UsersInfo` object with PercOS information, it needs to be run by an admin user
 * `setUsersInfo(self, usersinfo)`: This method will get a [`UsersInfo`](#usersinfo-class) object as an argument and set PercOS data accordingly, it needs to be run by an admin user
 # `UsersInfo` class
+### Variables:
+* `users`:       The list of saved users
+* `pases`:       The list of saved passes
+* `superusers`:  The list of saved superusers
+* `normalusers`: The list of saved normal users
+* `perms`:       The list of permissions
