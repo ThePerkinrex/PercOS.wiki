@@ -10,6 +10,7 @@
 * `call(self, args=None)`: The method you need to override. It is executed when the function is called
 * `getUsersInfo(self)`: This method will return a `UsersInfo` object with PercOS information, it needs to be run by an admin user
 * `setUsersInfo(self, usersinfo)`: This method will get a [`UsersInfo`](#usersinfo-class) object as an argument and set PercOS data accordingly, it needs to be run by an admin user
+* `execute(self, comm)`: This method will execute a command being `comm` the string of the command as you'd write it in PercOS
 # `UsersInfo` class
 ### Variables:
 * `users`:       The list of saved users
